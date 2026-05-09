@@ -105,7 +105,7 @@ export const Footer = () => (
                 WhatsApp: {WHATSAPP_NUMBER_DISPLAY}
               </a>
             </li>
-            <li>Email: hello@mathsseekhlo.in</li>
+            <li>Email: founders@mathsseekhlo.in</li>
           </ul>
         </div>
       </div>
